@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Tahmid Hassan 👋
 
-<!--
-**tahmid-hassan/tahmid-hassan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Aspiring AI/ML Researcher & Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science and Engineering student from Bangladesh with a strong interest in Artificial Intelligence, Machine Learning, and Computer Vision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how intelligent systems learn from visual data, understand complex patterns, and solve meaningful real-world problems. I'm particularly interested in building efficient and interpretable machine learning models while developing my research skills.
+
+---
+
+### Research Interests
+
+- Artificial Intelligence & Machine Learning
+- Computer Vision
+- Explainable AI (XAI)
+- Self-Supervised Learning
+- Robustness & Generalization
+- Lightweight Deep Learning Models
+
+### Technical Skills
+
+- **Languages:** Python, PHP, SQL
+- **Machine Learning:** Scikit-learn
+- **Deep Learning:** PyTorch, TensorFlow
+- **Data Science:** NumPy, Pandas, Matplotlib
+- **Tools:** Git, GitHub, Google Colab
+
+### Current Focus
+
+- Strengthening my foundations in Machine Learning and Deep Learning.
+- Exploring research problems in Computer Vision.
+- Studying modern deep learning architectures and research papers.
+- Developing practical projects and research-oriented implementations.
+
+### Connect With Me
+
+- **GitHub:** [@tahmid-hassan](https://github.com/tahmid-hassan)
+
+- **Email:** [tanvirtahmid673@gmail.com]
+
+---
+
+*Always learning, building, and exploring new research directions.*
