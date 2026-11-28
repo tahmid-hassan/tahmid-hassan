@@ -34,7 +34,7 @@ I enjoy exploring how intelligent systems learn from visual data, understand com
 
 ### Connect With Me
 
-- **GitHub:** [@tahmid-hassan](https://github.com/tahmid-hassan)
+- **GitHub:** [@Tahmid Hassan](https://github.com/tahmid-hassan)
 
 - **Email:** [tanvirtahmid673@gmail.com]
 
